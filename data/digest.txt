@@ -1,9 +1,11 @@
-Updated Sat 05 Dec 19:19 UK time
+Updated Sat 05 Dec 23:16 UK time
 
+!! DATA WARNING - these sources had a problem on the last update,
+!! so the lists below may be missing or out of date for them:
+- WWC Play-Offs fixtures: the source returned nothing
+
+========================================
 TODAY'S FIXTURES - Saturday 05 December 2026
-
-England Women
-England vs Ukraine - 17:30 - ITV1, STV, ITVX, STV Player
 
 WWC Play-Offs
 Italy vs Finland - 20:15
