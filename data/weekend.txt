@@ -1,10 +1,5 @@
-Updated Sun 06 Dec 02:22 UK time
+Updated Sun 06 Dec 14:22 UK time
 
-!! DATA WARNING - these sources had a problem on the last update,
-!! so the lists below may be missing or out of date for them:
-- WWC Play-Offs fixtures: the source returned nothing
-
-========================================
 WEEKEND FIXTURES - 05 Dec & 06 Dec 2026
 
 ========================================
@@ -64,9 +59,3 @@ Bournemouth Sports vs Gwalia United - 14:00
 Bristol Rovers vs Marine Academy Plymouth - 14:00
 Maidenhead United vs Bridgwater United - 14:00
 Wycombe Wanderers vs Keynsham Town - 14:00
-
-Adran Premier
-Aberystwyth Town vs Briton Ferry Llansawel - 14:00
-Cardiff Met vs Wrexham - 14:00
-The New Saints vs Cardiff City - 14:00
-Swansea City vs Barry Town Utd - 14:00
