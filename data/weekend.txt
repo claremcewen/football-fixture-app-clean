@@ -1,5 +1,10 @@
-Updated Sun 13 Dec 09:08 UK time
+Updated Sun 13 Dec 19:54 UK time
 
+!! DATA WARNING - these sources had a problem on the last update,
+!! so the lists below may be missing or out of date for them:
+- Women's FA Cup fixtures: the source returned nothing
+
+========================================
 WEEKEND FIXTURES - 12 Dec & 13 Dec 2026
 
 ========================================
@@ -12,42 +17,19 @@ No fixtures.
 
 SUNDAY 13 DECEMBER FIXTURES
 
-WSL
-Crystal Palace vs Manchester City - 12:00 - Sky Sports
-Manchester United vs Brighton & Hove Albion - 12:00 - Sky Sports
-West Ham United vs Aston Villa - 14:00 - Sky Sports
-Birmingham City vs Liverpool - 14:00 - Sky Sports
-
-Northern Premier Division
-Boldmere St Michaels vs Peterborough United - 15:00
-
 Division 1 Midlands
-Barnsley Women vs Worcester City Women - 14:00
-Kidderminster Harriers vs Notts County - 14:00
-Sporting Khalsa vs Northampton Town - 14:00
-Sutton Coldfield Town vs Chesterfield - 14:00
-Wythenshawe vs Sheffield FC - 14:00
 Leafield Athletic vs Lye Town - 15:00
 
 Division 1 North
-AFC Fylde vs York City - 14:00
-Blackburn Rovers vs Durham Cestria - 14:00
-Chorley vs Thornaby - 14:00
 Leeds United vs Chester Le Street Town - 14:00
 Norton & Stockton Ancients vs Halifax - 14:00
 Stockport County vs Bradford City - 14:00
 
 Division 1 South East
-Dartford vs Stevenage - 14:00
-Queens Park Rangers vs Actonians - 14:00
 Saltdean United vs Dulwich Hamlet - 14:00
-Chatham Town vs Luton Town - 14:30
 
 Division 1 South West
-Bridgwater United vs Bristol Rovers - 14:00
-Gwalia United vs Ascot United - 14:00
 Marine Academy Plymouth vs Abingdon United - 14:00
-Torquay United vs Wycombe Wanderers - 14:00
 
 Women's FA Cup
 Norwich City vs Bristol City - 12:00

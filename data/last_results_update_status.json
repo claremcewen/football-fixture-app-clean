@@ -1,15 +1,15 @@
 {
   "SWPL 1": {
     "ok": true,
-    "rows": 62
+    "rows": 63
   },
   "FAWNL": {
     "ok": true,
-    "rows": 96
+    "rows": 111
   },
   "Adran Premier": {
     "ok": true,
-    "rows": 12
+    "rows": 8
   },
   "England Women": {
     "ok": true,
@@ -29,7 +29,7 @@
   },
   "WSL": {
     "ok": true,
-    "rows": 80
+    "rows": 84
   },
   "WSL2": {
     "ok": true,
@@ -41,7 +41,7 @@
   },
   "Women's FA Cup": {
     "ok": true,
-    "rows": 73
+    "rows": 90
   },
   "NWSL": {
     "ok": true,
