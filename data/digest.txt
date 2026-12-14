@@ -1,57 +1,70 @@
-Updated Sun 13 Dec 19:54 UK time
+Updated Mon 14 Dec 02:32 UK time
 
 !! DATA WARNING - these sources had a problem on the last update,
 !! so the lists below may be missing or out of date for them:
 - Women's FA Cup fixtures: the source returned nothing
 
 ========================================
-TODAY'S FIXTURES - Sunday 13 December 2026
+TODAY'S FIXTURES - Monday 14 December 2026
 
-Division 1 Midlands
-Leafield Athletic vs Lye Town - 15:00
-
-Division 1 North
-Leeds United vs Chester Le Street Town - 14:00
-Norton & Stockton Ancients vs Halifax - 14:00
-Stockport County vs Bradford City - 14:00
-
-Division 1 South East
-Saltdean United vs Dulwich Hamlet - 14:00
-
-Division 1 South West
-Marine Academy Plymouth vs Abingdon United - 14:00
-
-Women's FA Cup
-Norwich City vs Bristol City - 12:00
-Sheffield United vs Burnley - 13:00
-Durham vs Stoke City - 13:00
-Derby County vs Leeds United - 13:00
-Chester-Le-Street Town vs Halifax - 13:00
-Ipswich Town vs Southampton - 13:30
-Stockport County vs Loughborough Lightning - 14:00
-Mancunian Unity vs Newcastle United - 14:00
-Middlesbrough vs Crewe Alexandra - 14:00
-AFC Wimbledon vs Lewes - 14:00
-Fulham vs Watford - 14:00
-Portsmouth vs Milton Keynes Dons - 14:00
-Oxford United vs Keynsham Town - 14:00
-Dulwich Hamlet vs Moneyfields - 14:00
-Wolverhampton Wanderers vs Cambridge United - 14:00
-Brentford vs Leicester City - 14:00
-Leafield Athletic vs Rugby Borough - 15:00
-
-SWPL 1
-Celtic vs Aberdeen - 12:00
+No fixtures.
 
 ========================================
 
-RESULTS ROUND-UP - Saturday 12 Dec
+WEEKEND ROUND-UP - Sat 12 Dec & Sun 13 Dec
 
 WSL
 Chelsea 5 - 1 London City Lionesses
+Manchester United 1 - 1 Brighton & Hove Albion
+Crystal Palace 2 - 2 Manchester City
+West Ham United 2 - 1 Aston Villa
+Birmingham City 2 - 4 Liverpool
+
+Northern Premier Division
+Boldmere St Michaels 1 - 2 Peterborough United
+
+Division 1 Midlands
+Wythenshawe 3 - 1 Sheffield FC
+Sutton Coldfield Town 1 - 2 Chesterfield
+Sporting Khalsa 1 - 0 Northampton Town
+Kidderminster Harriers 3 - 3 Notts County
+Barnsley Women 2 - 0 Worcester City Women
+
+Division 1 North
+Chorley 1 - 4 Thornaby
+Blackburn Rovers 0 - 3 Durham Cestria
+AFC Fylde 6 - 0 York City
+
+Division 1 South East
+Queens Park Rangers 3 - 0 Actonians
+Dartford 1 - 1 Stevenage
+Chatham Town 4 - 2 Luton Town
+
+Division 1 South West
+Bridgwater United 1 - 0 Bristol Rovers
+Torquay United 2 - 1 Wycombe Wanderers
+Gwalia United 12 - 0 Ascot United
 
 Women's FA Cup
 Nottingham Forest 3 - 2 Sunderland
+Norwich City 1 - 2 Bristol City
+Sheffield United 0 - 1 Burnley
+Chester-Le-Street Town 1 - 3 Halifax
+Ipswich Town 2 - 3 Southampton
+Derby County 4 - 1 Leeds United
+Durham 2 - 1 Stoke City
+Middlesbrough 5 - 0 Crewe Alexandra
+Mancunian Unity 0 - 13 Newcastle United
+Stockport County 3 - 2 Loughborough Lightning
+Portsmouth 2 - 0 MK Dons
+Oxford United 3 - 0 Keynsham Town
+Dulwich Hamlet 2 - 1 Moneyfields
+Wolverhampton Wanderers 4 - 0 Cambridge United
+Brentford 0 - 5 Leicester City
+Fulham 1 - 5 Watford
+AFC Wimbledon 0 - 1 Lewes
+Leafield Athletic 1 - 6 Rugby Borough
 
 SWPL 1
 Rangers 4 - 0 Partick Thistle
+Celtic 9 - 0 Aberdeen
