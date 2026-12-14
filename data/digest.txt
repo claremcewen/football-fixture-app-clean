@@ -1,10 +1,5 @@
-Updated Mon 14 Dec 02:32 UK time
+Updated Mon 14 Dec 07:04 UK time
 
-!! DATA WARNING - these sources had a problem on the last update,
-!! so the lists below may be missing or out of date for them:
-- Women's FA Cup fixtures: the source returned nothing
-
-========================================
 TODAY'S FIXTURES - Monday 14 December 2026
 
 No fixtures.
