@@ -1,11 +1,5 @@
-Updated Thu 17 Dec 01:48 UK time
+Updated Thu 17 Dec 11:39 UK time
 
-!! DATA WARNING - these sources had a problem on the last update,
-!! so the lists below may be missing or out of date for them:
-- UWCL fixtures: the source returned nothing
-- Subway Players Cup fixtures: the source returned nothing
-
-========================================
 WEEKEND FIXTURES - 19 Dec & 20 Dec 2026
 
 ========================================
