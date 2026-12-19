@@ -1,7 +1,7 @@
 {
   "WSL": {
     "ok": true,
-    "rows": 91
+    "rows": 89
   },
   "WSL2": {
     "ok": true,
@@ -36,8 +36,9 @@
     "rows": 25
   },
   "Subway Players Cup": {
-    "ok": true,
-    "rows": 4
+    "ok": false,
+    "rows": 4,
+    "note": "scraper raised: 'NoneType' object has no attribute 'strip'"
   },
   "Women's FA Cup": {
     "ok": true,
