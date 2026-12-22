@@ -16,8 +16,9 @@
     "rows": 0
   },
   "UWCL": {
-    "ok": true,
-    "rows": 8
+    "ok": false,
+    "rows": 8,
+    "note": "scraper returned 0 rows; fell back to previous data"
   },
   "WWC Play-Offs": {
     "ok": true,
@@ -33,7 +34,7 @@
   },
   "SWPL 1": {
     "ok": true,
-    "rows": 20
+    "rows": 22
   },
   "Subway Players Cup": {
     "ok": false,
