@@ -55,15 +55,14 @@ Subway Players Cup,Football,Subway Players Cup,England,,Brighton & Hove Albion,L
 SWPL 1,Football,SWPL 1,Scotland,,Hearts,Spartans,2027-01-13 19:45,The Vanloq Community Stadium,,,https://swpl.uk/match-centre/swpl/
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Southampton,Arsenal,2027-01-15 19:30,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Brighton & Hove Albion,Everton,2027-01-16 12:30,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
+Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Bristol City,Liverpool,2027-01-16 17:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Tottenham Hotspur,Newcastle United,2027-01-16 17:45,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 SWPL 1,Football,SWPL 1,Scotland,,Celtic,Glasgow City,2027-01-17 12:00,Kirkintilloch Community Sports Complex,,,https://swpl.uk/match-centre/swpl/
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Durham,Watford,2027-01-17 12:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Birmingham City,Stockport County,2027-01-17 12:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,London City Lionesses,Manchester City,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
-Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Bristol City,Liverpool,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Manchester United,Dulwich Hamlet,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Chelsea,West Ham United,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
-Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Leicester City,Portsmouth,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Aston Villa,Halifax,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Charlton Athletic,Burnley,2027-01-17 13:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Division 1 South West,Football,Division 1 South West,England,Tier 4,Bridgwater United,Wycombe Wanderers,2027-01-17 14:00,-,,,https://wnl.thefa.com/fixtures
@@ -77,6 +76,7 @@ Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Oxfo
 Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Wolverhampton Wanderers,Rugby Borough,2027-01-17 14:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adran Premier,Football,Adran Premier,Wales,,Barry Town Utd,Aberystwyth Town,2027-01-17 14:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
 Adran Premier,Football,Adran Premier,Wales,,Cardiff Met,Briton Ferry Llansawel,2027-01-17 14:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
+Adobe Women's FA Cup - Fourth Round Proper,Football,Women's FA Cup,England,,Leicester City,Portsmouth,2027-01-17 15:00,-,,,https://www.thefa.com/competitions/the-womens-fa-cup/fixtures
 Adran Premier,Football,Adran Premier,Wales,,Swansea City,The New Saints,2027-01-17 15:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
 SWPL 1,Football,SWPL 1,Scotland,,Motherwell,Hibernian,2027-01-17 16:10,The Bumblebee Stadium,,,https://swpl.uk/match-centre/swpl/
 Adran Premier,Football,Adran Premier,Wales,,Wrexham,Cardiff City,2027-01-17 17:15,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
@@ -160,7 +160,15 @@ Barclays WSL2,Football,WSL2,England,Tier 2,Sunderland,Durham,2027-01-31 14:00,Ep
 Barclays WSL2,Football,WSL2,England,Tier 2,Southampton,Burnley,2027-01-31 14:00,St. Mary's Stadium,YouTube,,https://www.wslfootball.com/fixtures/wsl2
 Barclays WSL2,Football,WSL2,England,Tier 2,Nottingham Forest,Ipswich Town,2027-01-31 14:00,The City Ground,YouTube,,https://www.wslfootball.com/fixtures/wsl2
 Barclays WSL2,Football,WSL2,England,Tier 2,Bristol City,Sheffield United,2027-01-31 14:00,Ashton Gate Stadium,YouTube,,https://www.wslfootball.com/fixtures/wsl2
+Division 1 Midlands,Football,Division 1 Midlands,England,Tier 4,Lye Town,Wythenshawe,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+Division 1 North,Football,Division 1 North,England,Tier 4,Thornaby,AFC Fylde,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+Division 1 North,Football,Division 1 North,England,Tier 4,Stockport County,Bradford City,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+Division 1 South East,Football,Division 1 South East,England,Tier 4,Saltdean United,Dulwich Hamlet,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
 Southern Premier Division,Football,Southern Premier Division,England,Tier 3,Portsmouth,AFC Wimbledon,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+The FA WNL Cup,Football,FAWNL Cup,England,,AFC Bournemouth,Chelsea U21,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+The FA WNL Cup,Football,FAWNL Cup,England,,Fulham,Exeter City,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+The FA WNL Cup,Football,FAWNL Cup,England,,Liverpool Feds,Stoke City,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
+The FA WNL Cup,Football,FAWNL Cup,England,,Norwich City,Hull City,2027-01-31 14:00,-,,,https://wnl.thefa.com/fixtures
 Adran Premier,Football,Adran Premier,Wales,,Aberystwyth Town,Wrexham,2027-01-31 14:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
 Adran Premier,Football,Adran Premier,Wales,,Briton Ferry Llansawel,Swansea City,2027-01-31 14:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
 Adran Premier,Football,Adran Premier,Wales,,Cardiff City,Barry Town Utd,2027-01-31 14:00,-,,,https://faw.cymru/adran-leagues/adran-premier/fixtures-and-results/
@@ -275,6 +283,7 @@ Barclays WSL,Football,WSL,England,Tier 1,Aston Villa,Brighton & Hove Albion,2027
 Barclays WSL2,Football,WSL2,England,Tier 2,Sunderland,Ipswich Town,2027-02-14 14:00,Eppleton Colliery Football Ground,YouTube,,https://www.wslfootball.com/fixtures/wsl2
 Barclays WSL2,Football,WSL2,England,Tier 2,Southampton,Newcastle United,2027-02-14 14:00,Silverlake Stadium,YouTube,,https://www.wslfootball.com/fixtures/wsl2
 Barclays WSL2,Football,WSL2,England,Tier 2,Nottingham Forest,Bristol City,2027-02-14 14:00,The City Ground,YouTube,,https://www.wslfootball.com/fixtures/wsl2
+Division 1 Midlands,Football,Division 1 Midlands,England,Tier 4,Kidderminster Harriers,Lye Town,2027-02-14 14:00,-,,,https://wnl.thefa.com/fixtures
 Barclays WSL,Football,WSL,England,Tier 1,Manchester City,Manchester United,2027-02-14 14:30,Etihad Stadium,,,https://www.wslfootball.com/fixtures/wsl
 Southern Premier Division,Football,Southern Premier Division,England,Tier 3,Plymouth Argyle,Exeter City,2027-02-17 19:45,-,,,https://wnl.thefa.com/fixtures
 SWPL 1,Football,SWPL 1,Scotland,,Glasgow City,Hibernian,2027-02-21 13:00,Petershill Park,,,https://swpl.uk/match-centre/swpl/
