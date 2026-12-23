@@ -1,17 +1,17 @@
-Updated Tue 22 Dec 22:02 UK time
+Updated Wed 23 Dec 01:26 UK time
 
 !! DATA WARNING - these sources had a problem on the last update,
 !! so the lists below may be missing or out of date for them:
+- UWCL fixtures: the source returned nothing
 - Subway Players Cup fixtures: the update failed
 
 ========================================
-TODAY'S FIXTURES - Tuesday 22 December 2026
+TODAY'S FIXTURES - Wednesday 23 December 2026
 
 No fixtures.
 
 ========================================
 
-RESULTS ROUND-UP - Monday 21 Dec
+RESULTS ROUND-UP - Tuesday 22 Dec
 
-WSL2
-Bristol City 1 - 1 Nottingham Forest
+No results found.
