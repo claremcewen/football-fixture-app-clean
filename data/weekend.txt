@@ -1,8 +1,7 @@
-Updated Thu 24 Dec 22:01 UK time
+Updated Fri 25 Dec 01:21 UK time
 
 !! DATA WARNING - these sources had a problem on the last update,
 !! so the lists below may be missing or out of date for them:
-- UWCL fixtures: the source returned nothing
 - Subway Players Cup fixtures: the update failed
 
 ========================================
