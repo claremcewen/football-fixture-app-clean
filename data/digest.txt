@@ -1,17 +1,16 @@
-Updated Wed 30 Dec 22:48 UK time
+Updated Thu 31 Dec 01:43 UK time
 
 !! DATA WARNING - these sources had a problem on the last update,
 !! so the lists below may be missing or out of date for them:
-- UWCL fixtures: the source returned nothing
 - Subway Players Cup fixtures: the update failed
 
 ========================================
-TODAY'S FIXTURES - Wednesday 30 December 2026
+TODAY'S FIXTURES - Thursday 31 December 2026
 
 No fixtures.
 
 ========================================
 
-RESULTS ROUND-UP - Tuesday 29 Dec
+RESULTS ROUND-UP - Wednesday 30 Dec
 
 No results found.
